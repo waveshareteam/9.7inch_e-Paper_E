@@ -5,7 +5,7 @@
 The 9.7inch E-Paper (E) is a full-color e-ink screen with a resolution of 1120 × 784. It adopts the SPI communication interface and features low power consumption, wide viewing Angle and the ability to retain the last screen display content when power is off. The module version can be connected to main control boards such as Raspberry Pi, Arduino, STM32, ESP32, etc. through the SPI interface.
 
 - [Purchase Link](https://www.waveshare.com/9.7inch-e-paper-e.htm)
-- [Documentation](https://docs.waveshare.com/9.7inch_e-Paper_HAT%2B_%28E%29)
+- [Documentation](https://docs.waveshare.com/9.7inch_e-Paper_E)
 
 ![Waveshare 9.7inch e-Paper (E)](assets/9.7inch-e-Paper-E-1.webp)
 
